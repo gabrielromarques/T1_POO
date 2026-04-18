@@ -1,0 +1,128 @@
+ano;veiculo;fator impacto;titulo;autores;tipo;pontuacao
+2016;SoSyM;0.000;Toward a well-founded theory for multi-level conceptual modeling;4332944687727590;Periodico;0.000
+2016;CAISE;0.000;Engineering Requirements with Desiree: An Empirical Evaluation;5297252436860003;Conferencia;0.000
+2016;WWW;0.000;Applying a Multi-Level Modeling Theory to Assess Taxonomic Hierarchies in Wikidata;4332944687727590,5297252436860003;Conferencia;0.000
+2016;ACM SAC;0.000;An Ontology Pattern Language for Service Modeling;5297252436860003,8826584877205264,9264617752964635;Conferencia;0.000
+2016;EMMSAD;0.000;PoN-S: A Systematic Approach for Applying the Physics of Notation (PoN);5297252436860003,8826584877205264,9264617752964635;Conferencia;0.000
+2016;FOIS;0.000;Towards an Ontology of Requirements at Runtime;9264617752964635,2762374760685577,5297252436860003,1688136556728644;Conferencia;0.000
+2016;BPM;0.000;Ontological Considerations about the Representation of Events and Endurants in Business Models;4332944687727590,5297252436860003;Conferencia;0.000
+2016;ISWC;0.000;Expressive Multi-Level Modeling for the Semantic Web;4332944687727590,5297252436860003;Conferencia;0.000
+2016;RCIS;0.000;How Software Changes the World: The Role of Assumptions;5297252436860003;Conferencia;0.000
+2016;AI*IA;0.000;Relationships and Events: Towards a General Theory of Reification and Truthmaking;5297252436860003;Conferencia;0.000
+2016;QMMQ ;0.000;The Design of a Core Value Ontology using Ontology Patterns;5297252436860003;Conferencia;0.000
+2016;ONTOBRAS ;0.000;Extending an Ontology Editor for Domain-related Ontology Patterns Reuse: An Application in the Collaboration Domain;5297252436860003,1688136556728644;Conferencia;0.000
+2016;CAISE;0.000;Using a Well-Founded Multi-Level Theory to Support the Analysis and Representation of the Powertype Pattern in Conceptual Modeling;4332944687727590,5297252436860003;Conferencia;0.000
+2016;EMMSAD;0.000;Representing Dynamic Invariants in Ontologically Well-Founded Conceptual Models;4332944687727590;Conferencia;0.000
+2016;EDOCW;0.000;Service Commitments and Capabilities across the ArchiMate Architectural Layers;4332944687727590,9264617752964635;Conferencia;0.000
+2016;ONTOBRAS ;0.000;An Ontological Analysis of Capability Modeling in Defense Enterprise Architecture Frameworks;4332944687727590,5297252436860003;Conferencia;0.000
+2016;SBQS;0.000;Integrating Tools to Support Software Measurement.;8826584877205264,9264617752964635;Conferencia;0.000
+2016;SBQS;0.000;An Ontology-Based Approach for Software Measurement Systems Integration;8826584877205264,9264617752964635;Conferencia;0.000
+2016;SBQS;0.000;Semantic Documentation in Project Management. In: XV Simpósio Brasileiro de Qualidade de Software;8826584877205264,9264617752964635;Conferencia;0.000
+2016;SBQS;0.000;Measures Suitable for SPC: A Systematic Mapping;8826584877205264;Conferencia;0.000
+2016;EKAW;0.000;SEON: A Software Engineering Ontology Network;9264617752964635,8826584877205264,5297252436860003;Conferencia;0.000
+2016;ONTOBRAS ;0.000;Process Integration in Semantic Enterprise Application Integration: a Systematic Mapping;8826584877205264,9264617752964635 ;Conferencia;0.000
+2016;SEAMS;0.000;Model predictive control for software systems with CobRA;2762374760685577;Conferencia;0.000
+2016;Webmedia;0.000;A Framework-based Approach for the Integration of Web-based Information Systems on the Semantic Web;2762374760685577;Conferencia;0.000
+2015;CAISE;0.000;We need to Discuss the Relationship: Revisiting Relationships as Modeling Constructs;5297252436860003;Conferencia;0.000
+2015;ACM SAC;0.000;Towards an Ontology Pattern Language for Harmonizing Software Process related ISO Standards;5297252436860003,8826584877205264,9264617752964635;Conferencia;0.000
+2015;REFSQ;0.000;From Stakeholder?s Requirements to Formal Specifications through Refinement;5297252436860003;Conferencia;0.000
+2015;VMBO;0.000;Modeling Service Dynamics: a Case Study;5297252436860003;Conferencia;0.000
+2015;ER;0.000;Ontology Engineering by Combining Ontology Patterns;5297252436860003,9264617752964635;Conferencia;0.000
+2015;ER;0.000;Towards a Service Ontology Pattern Language;5297252436860003,8826584877205264,9264617752964635;Conferencia;0.000
+2015;EDOC;0.000;OntoUML Lightweight Editor: A Model-Based Environment to Build, Evaluate and Implement Reference Ontologies.;5297252436860003,4332944687727590;Conferencia;0.000
+2015;FOFAI;0.000;Towards an Ontological Analysis of Powertypes;5297252436860003,4332944687727590;Conferencia;0.000
+2015;ICAIL;0.000;Towards A Legal Core Ontology Based on Alexy?s Theory of Fundamental Rights;5297252436860003,4332944687727590;Conferencia;0.000
+2015;ONTOBRAS ;0.000;A Systematic Mapping of the Literature on Legal Core Ontologies;5297252436860003,4332944687727590;Conferencia;0.000
+2015;ONTOBRAS ;0.000;An Empirical Study to validate the Use of Ontological Guidelines in the Creation of i* Models;5297252436860003,1688136556728644;Conferencia;0.000
+2015;PoEM;0.000;Ontology-based Modeling of Cloud Services: Challenges and Perspectives;5297252436860003,8826584877205264,9264617752964635;Conferencia;0.000
+2015;ER;0.000;Extending the Foundations of Ontology-based Conceptual Modeling with a Multi-Level Theory;5297252436860003,4332944687727590;Conferencia;0.000
+2015;OXFORD;0.000; A commitment-based reference ontology for services.;5297252436860003,4332944687727590,9264617752964635;Periodico;0.000
+2015;OXFORD;0.000;Modeling resources and capabilities in enterprise architecture: A well-founded ontology-based proposal for ArchiMate;5297252436860003,4332944687727590;Periodico;0.000
+2015;DKE;0.000;Ontological anti-patterns: empirically uncovered error-prone structures in ontology-driven conceptual models;5297252436860003;Periodico;0.000
+2015;AO;0.000;Towards ontological foundations for conceptual modeling: The unified foundational ontology (UFO) story;5297252436860003,4332944687727590,1688136556728644;Periodico;0.000
+2015;ACR;0.000;An ISO-based software process ontology pattern language and its application for harmonizing standards;5297252436860003,8826584877205264,9264617752964635;Periodico;0.000
+2015;CogSIMA;0.000;Assessing situation models with a lightweight formal method;4332944687727590;Conferencia;0.000
+2015;EDOC;0.000;Towards Capturing Strategic Planning in EA;4332944687727590;Conferencia;0.000
+2015;EDOC;0.000;A Semantic Foundation for Organizational Structures: A Multi-level Approach.;4332944687727590;Conferencia;0.000
+2015;QMMQ ;0.000;Modeling Stories for Conceptual Model Assessment;4332944687727590;Conferencia;0.000
+2015;CAISE;0.000;Aligning Enterprise Architecture with Strategic Planning;4332944687727590;Conferencia;0.000
+2015;iSys;0.000;Tools Integration for Supporting Software Measurement: A Systematic Literature Review;8826584877205264,9264617752964635;Periodico;0.000
+2015;ICEIS;0.000;Metrics to Support IT Service Maturity Models: A Systematic Mapping;8826584877205264;Conferencia;0.000
+2015;SEKE;0.000;Integration of Software Measurement Supporting Tools: A Mapping Study;8826584877205264,9264617752964635 ;Conferencia;0.000
+2015;WTDQS;0.000;Um Método para Seleção de Indicadores de Serviços de TI;8826584877205264;Conferencia;0.000
+2015;ONTOBRAS ;0.000;Exploring Ontologies for Semantic Documentation in Project Management;8826584877205264,9264617752964635 ;Conferencia;0.000
+2015;PROFES;0.000;SINIS: A Method to Select Indicators for IT Services;8826584877205264;Conferencia;0.000
+2015;AO;0.000; An ontology of online user feedback in software engineering;1688136556728644;Periodico;0.000
+2015;ER;0.000;A Method to Align Goals and Business Processes;1688136556728644;Conferencia;0.000
+2015;SEAA;0.000;Using the Findings of a Mapping Study to Conduct a Research Project: A Case in Knowledge Management in Software Testing;9264617752964635 ;Conferencia;0.000
+2015;ER;0.000;Capturing Variability in Adaptation Spaces: A Three-Peaks Approach;2762374760685577;Conferencia;0.000
+2015;Webmedia;0.000;A Model-Driven Approach for the Design of Web Information Systems based on Frameworks;2762374760685577;Conferencia;0.000
+2015;RBIE;0.000;Sobre a aplicação de ontologias para orientar agentes a responder perguntas;5454484334693909,9575037824966283;Periodico;0.000
+2015;Impresa;0.000;Trajetórias de aprendizagens em uma formação de professores na modalidade EAD;5454484334693909;Periodico;0.000
+2016;SBIE;0.000;EsCola ? Ambiente Educacional para Escrita Colaborativa;5454484334693909;Conferencia;0.000
+2016;WIE;0.000;Projetos Maker como Forma de Estimular o Raciocínio Formal através do Pensamento Computacional;5454484334693909;Conferencia;0.000
+2016;WIE;0.000;Aprendizagem colaborativa: desenvolvimento de Projetos de Aprendizagem em ambientes digitais;5454484334693909;Conferencia;0.000
+2016;CBIE;0.000;Apoio computacional para a Mediação Pedagógica em ?Debate de Teses?;5454484334693909;Conferencia;0.000
+2016;CBIE;0.000;AvaGames: Um Ambiente para Apoio a Avaliação da Aprendizagem em Jogos Digitais;5454484334693909;Conferencia;0.000
+2016;CBIE;0.000;Arcabouço Conceitual de Adaptação de Recursos Educacionais para Recomendação de Arquiteturas Pedagógicas;5454484334693909;Conferencia;0.000
+2016;CBIE;0.000;Um Ambiente para Autoria e Realização de Aventuras Pedagógicas Digitais;5454484334693909;Conferencia;0.000
+2016;CBIE;0.000;Os pequenos nativos digitais e suas percepções sobre o mundo digital;5454484334693909;Conferencia;0.000
+2016;PAEE;0.000;Aprendizagem Ativa no Desenvolvimento de Sistemas Colaborativos;5454484334693909;Conferencia;0.000
+2016;FIE;0.000;Methodology and a technological framework to maximize learning in a development of serious games distance course and the evaluation of learning;5454484334693909;Conferencia;0.000
+2016;SBSI;0.000;Metodologia de Avaliação de Portais da Transparência Municipais;5454484334693909;Conferencia;0.000
+2016;SABTIC;0.000;Um Sistema Especialista para o Planejamento de Auditorias Baseado em Análise de Riscos;5454484334693909;Conferencia;0.000
+2016;CINTED;0.000;Um Ambiente de Autoria para Aplicações com Realidade Aumentada: A3RA;5454484334693909;Conferencia;0.000
+2015;SBIE;0.000;AM: Uma Plataforma Digital para Criacao e Uso de Veículos de Comunicacao Locativos para Atividades Pedagogicas;5454484334693909,5998785809434157;Conferencia;0.000
+2015;SBIE;0.000;Apoio a mediação pedagógica em um Debate de Teses utilizando técnicas de processamento de texto;5454484334693909;Conferencia;0.000
+2015;SBIE;0.000;Explorando Arquiteturas Pedagógicas Recomendadas por meio de Agentes e Ontologia de Modelo do Aluno em Ambientes Virtuais de Aprendizagem;5454484334693909;Conferencia;0.000
+2015;SBIE;0.000;A multiplicidade de papéis e o suporte computacional às arquiteturas pedagógicas;5454484334693909;Conferencia;0.000
+2015;WIE;0.000;Relatos de Aprendizagens e Diretrizes para Planejamento de Disciplinas que usem Jogos Digitais aplicados à Educação;5454484334693909;Conferencia;0.000
+2015;SBGames;0.000;Avaliação para Aprendizagem Baseada em Jogos: Proposta de um Framework;5454484334693909;Conferencia;0.000
+2015;SBGames;0.000;Jogos Educacionais Adaptativos: Promovendo Experiências Personalizadas;5454484334693909;Conferencia;0.000
+2015;SBGames;0.000;Modelo para um Framework Computacional para Avaliação Formativa da Aprendizagem em Jogos Digitais;5454484334693909;Conferencia;0.000
+2015;FIE;0.000;Adaptation Resources in Virtual Learning Environments under Constructivist Approach: A Systematic Review;5454484334693909;Conferencia;0.000
+2016;SBIE;0.000;NaPontaDaLíngua: Um Aplicativo para Apoiar o Processo de Ensino-Aprendizagem da Língua Portuguesa;9575037824966283;Conferencia;0.000
+2016;SBIE;0.000;Uma Plataforma de Serviços para Mapas Conceituais;9575037824966283;Conferencia;0.000
+2016;CMC;0.000;AUTOMATIC CONSTRUCTION OF CONCEPT MAPS FROM TEXTS;9575037824966283;Conferencia;0.000
+2016;CMC;0.000;ONTOMAP: A SERVICE FOR THE TRANSFORMATION OF CONCEPT MAPS TO SHALLOW OWL ONTOLOGIES;9575037824966283;Conferencia;0.000
+2016;LACLO;0.000;An innovative methodology based on mediation for technological distance learning: A case study of the ?integrated student? Project;9575037824966283;Conferencia;0.000
+2016;LACLO;0.000;A categorization of technological approaches to concept maps construction;9575037824966283;Conferencia;0.000
+2016;LACLO;0.000; An IoT computational robotics learning laboratory in Vila Velha, Espirito Santo;9575037824966283;Conferencia;0.000
+2016;TISE;0.000;Utilizando o SCRATCH no desenvolvimento de lógica de programação como contribuição interdisciplinar;9575037824966283;Conferencia;0.000
+2015;TISE;0.000;AMBIENTE VIRTUAL DE APRENDIZAGEM - A INCLUSÃO AUTÔNOMA DOS APRENDIZES DEFICIENTES VISUAIS;9575037824966283;Conferencia;0.000
+2015;TISE;0.000;Contextualização e Caracterização de uma Abordagem Tecnológica para a Construção de Mapas Conceituais;9575037824966283;Conferencia;0.000
+2015;TISE;0.000; OntoMap: De Mapas Conceituais a Ontologias OWL;9575037824966283;Conferencia;0.000
+2015;TISE;0.000;Automatizando uma argumentação construtivista por meio dos mapas conceituais;9575037824966283;Conferencia;0.000
+2015;DLC;0.000;Un Estudio de Caso de Reconocimiento de Patrones en los Textos Colectivos en el Ciberespacio Mediante la Herramienta Wiki en Cursos a Distancia de Pregrado;9575037824966283;Periodico;0.000
+2015;RIA;0.000;CAPCOM ? Construtor de Arquiteturas Pedagógicas para Dinâmicas Colaborativas com Dados Multimídia;9575037824966283;Periodico;0.000
+2016;SBSC;0.000;CAPCOM - Construtor de Arquiteturas Pedagógicas para Dinâmicas Colaborativas com Multimı́dia;5998785809434157;Conferencia;0.000
+2016;SBIE;0.000;Ambiente para Aprendizagem de Programação fundamentado em Arquiteturas Pedagógicas;5998785809434157;Conferencia;0.000
+2016;CBIE;0.000;Uma plataforma para construção de arquiteturas pedagógicas para a aprendizagem de LIBRAS;5998785809434157;Conferencia;0.000
+2016;CBIE;0.000;CAPCOM - Construtor de Arquiteturas Pedagógicas Colaborativas para Operações Cognitivas sobre Dados Multimídia;5998785809434157;Conferencia;0.000
+2016;Webmedia;0.000;ExCAM - Uma metodologia Crowdsourcing para a autoria de conteúdo extra para vídeos;5998785809434157;Conferencia;0.000
+2015;ICAI;0.000; A Cluster-based Algorithm for Anomaly Detection in Time Series Using Mahalanobis Distance;5998785809434157;Conferencia;0.000
+2015;SBSC;0.000;Modelo para descrição de espaços colaborativos: Apoiando a realização de Arquiteturas Pedagógicas;5998785809434157,5454484334693909;Conferencia;0.000
+2015;SBIE;0.000;MVLIBRAS: ambiente digital para comunidades de aprendizagem com recursos inclusivos para surdos;5998785809434157;Conferencia;0.000
+2015;TISE;0.000;Ambiente multiagente para interações síncronas;5998785809434157;Conferencia;0.000
+2015;TISE;0.000;Reconhecimento de voz para Inclusão de deficientes visuais em ambientes virtuais de aprendizagem;5998785809434157,9575037824966283;Conferencia;0.000
+2015;WAPSEDI;0.000;Uma Arquitetura Pedagógica para Aprendizagem de Pilotagem de Aeronaves;5998785809434157;Conferencia;0.000
+2015;TISE;0.000;CriEduc - Sistema web de aprendizagem com tecnologias geoespaciais;5998785809434157;Conferencia;0.000
+2016;ITOR;0.000;Exact formulations for the minimum interference problem in k -connected ad hoc wireless networks;8323084944042061;Periodico;0.000
+2016;SBPO;0.000;Conjunto Mínimo de Observadores para Geração de Matrizes de Tráfego;8323084944042061;Conferencia;0.000
+2015;SBPO;0.000;Scheduling Connected Topologies in Wireless Sensor Networks under the Physical Interference Model;8323084944042061;Conferencia;0.000
+2015;ERI;0.000;RaspiWRT: Dispositivo Aberto para Programação e Configuração de Redes Domésticas usando\Raspberry Pi e Linux;8323084944042061;Conferencia;0.000
+2015;IBM;0.000;Toward a platform to support vocational training of people with disabilities;4894515763733502;Periodico;0.000
+2016;DocEng;0.000;A Lightweight and Efficient Mechanism for Fixing the Synchronization of Misaligned Subtitle Documents;4894515763733502;Conferencia;0.000
+2016;Web4All;0.000; Identifying challenges and opportunities in computer-based vocational training for low-income communities of people with intellectual disabilities;4894515763733502;Conferencia;0.000
+2016;SBPO;0.000; Inserção de restrições de sincronização no roteamento de veículos ? Aplicação a um problema no setor florestal;4695002674556067;Conferencia;0.000
+2016;SBPO;0.000;Meta-heurística grasp aplicada ao problema do corte bidimensional não-guilhotinado;4695002674556067;Conferencia;0.000
+2016;SBPO;0.000;Um algoritmo grasp para o SALBP-2;4695002674556067;Conferencia;0.000
+2016;SBPO;0.000;Um algoritmo simulaterd annealing e um híbrido VNS/ILS para resolver o problema de layout em múltiplas linhas;4695002674556067;Conferencia;0.000
+2015;SBPO;0.000;Um Simples e Robusto GRASP para o Job Shop Scheduling Problem;4695002674556067;Conferencia;0.000
+2015;SBPO;0.000;Meta heurística Simulated Annealing aplicada ao problema de corte bidimensional não-guilhotinado;4695002674556067;Conferencia;0.000
+2015;SBPO;0.000;Simulated Annealing Aplicado ao Problema de Ordenação em Linhas Paralelas;4695002674556067;Conferencia;0.000
+2015;SBPO;0.000;Um algoritmo GRASP aplicado ao problema de layout de facilidades em fila única.;4695002674556067;Conferencia;0.000
+2015;SBPO;0.000;Desenvolvimento de um algoritmo de Busca Local Iterada para o problema Dial-a-Ride;4695002674556067;Conferencia;0.000
+2015;ENEGEP;0.000;A qualidade do serviço de transporte de cadeirantes na grande Vitória-ES;4695002674556067;Conferencia;0.000
+2015;ENEGEP;0.000;meta-heurística simulated annealing aplicada ao problema do roteamento de veículos capacitados com restrições de carregamento bidimensional;4695002674556067;Conferencia;0.000
+2015;ENMC;0.000;Um algoritmo ILS para o Problema de Alocação de Facilidades em um Corredor;4695002674556067;Conferencia;0.000
